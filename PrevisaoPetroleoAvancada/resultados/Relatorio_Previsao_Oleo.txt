@@ -1,0 +1,15 @@
+
+==================================================
+ SISTEMA AVANÇADO DE PREVISÃO DE PETRÓLEO 
+==================================================
+
+
+--- Performance: ARIMA(5,1,0) ---
+RMSE: 5.1741
+MAE: 4.0199
+MAPE (%): 4.5672
+
+--- Performance: Híbrido (Wavelet+UCM+GARCH) ---
+RMSE: 6.7581
+MAE: 5.0585
+MAPE (%): 5.7947
